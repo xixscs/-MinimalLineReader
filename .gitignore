@@ -1,0 +1,20 @@
+# Build output
+Reader.exe
+
+# Temporary files
+*.tmp
+*.dat
+lib/.tmp/
+lib/reader-progress.dat
+
+# IDE files
+*.user
+*.suo
+*.vs/
+.vs/
+.idea/
+*.csproj.user
+
+# OS files
+Thumbs.db
+Desktop.ini
